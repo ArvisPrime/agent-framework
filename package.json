@@ -1,0 +1,32 @@
+{
+    "name": "agent-framework",
+    "version": "1.0.0",
+    "description": "Reusable multi-agent orchestration system for AI-assisted development",
+    "type": "module",
+    "main": "orchestrator/index.js",
+    "bin": {
+        "agent-framework": "./orchestrator/index.js"
+    },
+    "scripts": {
+        "init": "node orchestrator/index.js init",
+        "run": "node orchestrator/index.js run",
+        "verify": "node orchestrator/index.js verify",
+        "spawn": "node orchestrator/index.js spawn",
+        "status": "node orchestrator/index.js status",
+        "auto": "node orchestrator/index.js auto"
+    },
+    "dependencies": {
+        "chokidar": "^3.6.0",
+        "commander": "^12.1.0",
+        "chalk": "^5.3.0",
+        "ora": "^8.0.1"
+    },
+    "keywords": [
+        "ai",
+        "agents",
+        "orchestration",
+        "automation"
+    ],
+    "author": "Aegis Logic",
+    "license": "MIT"
+}
